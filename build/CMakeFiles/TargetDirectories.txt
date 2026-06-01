@@ -1,0 +1,8 @@
+/home/madhu/malloc_checker/build/CMakeFiles/intrinsics_gen.dir
+/home/madhu/malloc_checker/build/CMakeFiles/omp_gen.dir
+/home/madhu/malloc_checker/build/CMakeFiles/acc_gen.dir
+/home/madhu/malloc_checker/build/CMakeFiles/RISCVTargetParserTableGen.dir
+/home/madhu/malloc_checker/build/CMakeFiles/clang-tablegen-targets.dir
+/home/madhu/malloc_checker/build/CMakeFiles/MallocChecker.dir
+/home/madhu/malloc_checker/build/CMakeFiles/edit_cache.dir
+/home/madhu/malloc_checker/build/CMakeFiles/rebuild_cache.dir
